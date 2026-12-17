@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+output/
+config.json
+build/
+dist/
+*.spec
+*.exe
+*.mkv
+*.mp4
+_internal/
